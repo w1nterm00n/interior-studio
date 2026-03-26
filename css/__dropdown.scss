@@ -1,0 +1,41 @@
+@media (max-width: 1100px) {
+    .pages_column, .explore {
+        position: relative;
+        width: 120px;
+    }
+
+    .dropdown_toggle {
+        cursor: pointer;
+        padding: 10px;
+        color: #CDA274;
+        text-decoration: underline;
+    }
+
+    .dropdown_menu {
+        display: none !important;
+        position: absolute !important;
+        top: 30% !important;
+        left: 0 !important;
+        background-color: white;
+        border: 1px solid #ccc;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        width: 100%;
+    }
+
+    .dropdown_menu a {
+        display: block;
+        padding: 10px;
+        text-decoration: none !important;
+        color: black;
+    }
+
+    .dropdown_menu a:hover {
+        background-color: #f0f0f0;
+    }
+
+    /* Отображение меню при наведении */
+    .column:hover .dropdown_menu {
+        display: block !important;
+    }
+}
